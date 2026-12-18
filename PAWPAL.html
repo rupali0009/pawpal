@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PawPal | Pet care and adoption</title>
+  <meta name="description" content="Browse sample pet profiles and read introductory pet care information on PawPal.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-dark" aria-label="Main navigation">
+      <div class="container flex-column flex-lg-row align-items-start align-items-lg-center">
+        <a class="navbar-brand" href="#home">PawPal</a>
+
+        <ul class="navbar-nav flex-row flex-wrap ms-lg-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pets">Adoptable Pets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#care">Care and Food</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h1>Meet a pet who needs a home.</h1>
+            <p class="mt-3">
+              PawPal brings sample pet profiles, basic care topics, and an enquiry form together in one place.
+            </p>
+            <p class="notice">
+              This is a student project. The pets shown below are examples, not real shelter listings.
+            </p>
+            <a class="btn btn-primary mt-2" href="#pets">See the pet profiles</a>
+          </div>
+
+          <div class="col-lg-6">
+            <img class="hero-photo"
+                 src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1100&q=80"
+                 alt="A dog looking toward the camera">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" id="pets">
+      <div class="container">
+        <h2 class="section-title">Pets looking for a home</h2>
+        <p class="mb-4">These example profiles show the kind of information a real shelter listing could include.</p>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card pet-card">
+              <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=900&q=80"
+                   class="card-img-top" alt="Golden retriever sitting outdoors" loading="lazy">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start gap-2">
+                  <h3 class="h4 card-title">Bruno</h3>
+                  <span class="status">Example listing</span>
+                </div>
+                <p class="text-secondary">Dog · 3 years old</p>
+                <p><strong>Personality:</strong> Friendly and enjoys company.</p>
+                <p><strong>Daily needs:</strong> Walks, play, and time with people.</p>
+                <a class="btn btn-outline-primary" href="#contact">Ask about Bruno</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card pet-card">
+              <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80"
+                   class="card-img-top" alt="Cat sitting and looking toward the camera" loading="lazy">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start gap-2">
+                  <h3 class="h4 card-title">Milo</h3>
+                  <span class="status">Example listing</span>
+                </div>
+                <p class="text-secondary">Cat · 2 years old</p>
+                <p><strong>Personality:</strong> Curious and likes a calm space.</p>
+                <p><strong>Daily needs:</strong> Fresh water, play, and a clean litter area.</p>
+                <a class="btn btn-outline-primary" href="#contact">Ask about Milo</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card pet-card">
+              <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=900&q=80"
+                   class="card-img-top" alt="White cat resting indoors" loading="lazy">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start gap-2">
+                  <h3 class="h4 card-title">Cleo</h3>
+                  <span class="status">Example listing</span>
+                </div>
+                <p class="text-secondary">Cat · 1 year old</p>
+                <p><strong>Personality:</strong> Gentle and playful.</p>
+                <p><strong>Daily needs:</strong> A safe indoor space and time to settle in.</p>
+                <a class="btn btn-outline-primary" href="#contact">Ask about Cleo</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space bg-light" id="care">
+      <div class="container">
+        <h2 class="section-title">Care and food</h2>
+        <p class="mb-4">
+          A few introductory topics for new pet owners. Each animal has different needs, so ask a veterinarian or rescue centre for advice about a specific pet.
+        </p>
+
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="care-box">
+              <h3 class="h5">Food and water</h3>
+              <p class="mb-0">
+                Provide clean water and ask the pet’s current carer or a veterinarian about suitable food and feeding routines.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="care-box">
+              <h3 class="h5">Exercise and play</h3>
+              <p class="mb-0">
+                Plan daily activity that suits the pet’s age, health, and temperament. A vet can help with individual questions.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="care-box">
+              <h3 class="h5">Settling in</h3>
+              <p class="mb-0">
+                Prepare a quiet, safe place and give a newly adopted pet time to get used to its home and routine.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <p class="mt-4 mb-0">
+          Further reading:
+          <a href="https://www.rspca.org.uk/adviceandwelfare/pets/dogs" target="_blank" rel="noopener">RSPCA dog care advice</a>
+          and
+          <a href="https://www.rspca.org.uk/findapet/adopt" target="_blank" rel="noopener">RSPCA adoption guide</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-space" id="journey">
+      <div class="container">
+        <h2 class="section-title">A responsible adoption journey</h2>
+        <p class="mb-4">
+          A website can help someone begin an enquiry. The shelter or rescue organisation guides the actual adoption.
+        </p>
+
+        <div class="row g-4">
+          <div class="col-md-3">
+            <div class="step-number">1</div>
+            <h3 class="h5">Read the profile</h3>
+            <p>Learn about the pet’s personality and everyday needs.</p>
+          </div>
+          <div class="col-md-3">
+            <div class="step-number">2</div>
+            <h3 class="h5">Ask questions</h3>
+            <p>Contact the organisation responsible for the listing.</p>
+          </div>
+          <div class="col-md-3">
+            <div class="step-number">3</div>
+            <h3 class="h5">Meet the pet</h3>
+            <p>Follow the shelter’s process and see whether it is a good match.</p>
+          </div>
+          <div class="col-md-3">
+            <div class="step-number">4</div>
+            <h3 class="h5">Prepare your home</h3>
+            <p>Plan for the pet’s time, space, care, and ongoing costs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space bg-light" id="checklist">
+      <div class="container">
+        <div class="checklist">
+          <h2 class="section-title">Before you adopt</h2>
+          <ul class="mb-0">
+            <li>Everyone in your household is ready for a pet.</li>
+            <li>You have time for daily care and companionship.</li>
+            <li>You have planned for food and veterinary costs.</li>
+            <li>Your home and routine suit the animal’s needs.</li>
+            <li>If you rent, check that pets are allowed.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space contact-section" id="contact">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5" id="about">
+            <h2 class="section-title">About PawPal</h2>
+            <p>
+              PawPal is a student website project about pet adoption and introductory pet care. It is not connected to a shelter and does not confirm or arrange adoptions.
+            </p>
+            <h3 class="h5 mt-4">Contact</h3>
+            <p>For a real adoption, contact a local animal shelter or rescue organisation directly.</p>
+            <p class="mb-0">
+              <a href="mailto:hello@pawpal.example">hello@pawpal.example</a>
+              <span class="text-secondary">(example address)</span>
+            </p>
+          </div>
+
+          <div class="col-lg-7">
+            <h2 class="section-title">Adoption enquiry demo</h2>
+            <p>This form is for the class project. It does not send or save your information.</p>
+
+            <form>
+              <div class="mb-3">
+                <label class="form-label" for="visitorName">Your name</label>
+                <input class="form-control" id="visitorName" name="name" type="text" required>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label" for="visitorEmail">Email address</label>
+                <input class="form-control" id="visitorEmail" name="email" type="email" required>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label" for="petChoice">Pet you are asking about</label>
+                <select class="form-select" id="petChoice" name="pet" required>
+                  <option value="">Choose a sample pet</option>
+                  <option>Bruno</option>
+                  <option>Milo</option>
+                  <option>Cleo</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label" for="message">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+              </div>
+
+              <button class="btn btn-primary" type="button" disabled>Demo form only</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+      <span>PawPal · Student project</span>
+      <span>Example pet listings only</span>
+    </div>
+  </footer>
+</body>
+</html>
